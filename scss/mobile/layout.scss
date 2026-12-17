@@ -57,7 +57,6 @@
     }
 
     .nav-stacked {
-
         li,
         a {
             background: transparent;
@@ -89,4 +88,23 @@
     @include ClearMenu();
 
     background: $BGPrimary !important;
+}
+
+.mobile-tab-bar__controls {
+    @include ClearMenu();
+
+    .mobile-tab-bar__menu {
+        background: transparent;
+    }
+}
+
+html.mobile-tab-bar-visible .hamburger-panel .menu-panel.slide-in {
+    top: auto;
+    bottom: unset;
+
+    border-radius: 18px;
+}
+
+.mobile-tab-bar__views {
+    @include ClearMenu();
 }
