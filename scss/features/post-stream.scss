@@ -116,8 +116,14 @@ nav.post-controls .actions .double-button button.like .d-icon {
     margin-right: 5px;
 }
 
-.archetype-private_message .topic-map section {
-    background: transparent !important;
+.archetype-private_message .topic-map {
+    border-radius: 18px !important;
+
+    margin-left: unset !important;
+
+    section {
+        background: transparent !important;
+    }
 }
 
 .cooked img,
@@ -293,7 +299,7 @@ img.diff-del {
     }
 }
 
-@if $Post_Tags =="true" {
+@if $Post_Tags == "true" {
     span.staff a:after {
         content: "Staff";
 
@@ -328,7 +334,8 @@ img.diff-del {
 // many plugins .....
 
 aside.accepted-answer {
-    padding: var(--space-4) var(--topic-body-width-padding) var(--space-1) var(--topic-body-width-padding);
+    padding: var(--space-4) var(--topic-body-width-padding) var(--space-1)
+        var(--topic-body-width-padding);
     margin: 0px;
 }
 
@@ -339,7 +346,8 @@ aside.accepted-answer {
 p.assigned-to {
     @include ClearMenu();
 
-    margin: var(--space-4) var(--topic-body-width-padding) var(--space-1) var(--topic-body-width-padding);
+    margin: var(--space-4) var(--topic-body-width-padding) var(--space-1)
+        var(--topic-body-width-padding);
     padding: 15px;
 }
 
@@ -381,12 +389,12 @@ p.assigned-to {
 }
 
 .embedded-posts .topic-body {
-    width: 100%
+    width: 100%;
 }
 
 .embedded-posts.top {
     width: 95%;
-    border-top: 0px !important
+    border-top: 0px !important;
 }
 
 .loading-container {
@@ -406,7 +414,7 @@ p.assigned-to {
     }
 
     .topic-timer-info {
-        padding-left: var(--below-topic-margin)
+        padding-left: var(--below-topic-margin);
     }
 }
 
@@ -441,7 +449,7 @@ p.assigned-to {
     }
 
     *:not(.topic-post-visited-line) {
-        border: 0 !important
+        border: 0 !important;
     }
 
     .topic-post-visited-line {
@@ -455,7 +463,7 @@ p.assigned-to {
     }
 }
 
-.moderator .regular>.cooked {
+.moderator .regular > .cooked {
     background: transparent;
 }
 
@@ -479,7 +487,7 @@ p.assigned-to {
 }
 
 .reactions {
-    margin-left: .6em
+    margin-left: 0.6em;
 }
 
 .nested-view__op-menu .discourse-boosts__post-menu,
@@ -492,7 +500,7 @@ p.assigned-to {
 
     background: $BGPrimary !important;
 
-    top: calc(var(--header-offset, 0) + .7em);
+    top: calc(var(--header-offset, 0) + 0.7em);
 
     .nested-view__controls-left {
         padding: 0 5px;
@@ -510,11 +518,11 @@ p.assigned-to {
 }
 
 aside.onebox.github-onebox > .source.github-onebox__header {
-    background: $BGPrimary
+    background: $BGPrimary;
 }
 
 .lazy-video-wrapper {
-    max-width: 65%
+    max-width: 65%;
 }
 
 .signup-cta {

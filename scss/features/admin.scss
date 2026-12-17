@@ -681,4 +681,10 @@ div.edit-category .edit-category-title-bar {
 .upcoming-change__group-controls .d-multi-select-trigger,
 .upcoming-change__group-controls .d-multi-select-trigger__selected-item {
     @include ClearMenuNoBlur();
+
+    width: max-content !important;
+}
+
+.upcoming-changes-table td.d-table__cell {
+    width: 100%;
 }
