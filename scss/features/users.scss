@@ -5,7 +5,11 @@
 
 .user-main {
     background:
-        linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, var(--secondary) 65%),
+        linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0) 0%,
+            var(--secondary) 65%
+        ),
         var(--profile-bg-img);
 
     background-size: cover;
@@ -21,25 +25,24 @@
     }
 
     .about {
-        background: var(--profile-bg-img);
+        // background: var(--profile-bg-img);
 
         border-radius: 16px;
         padding: 10px;
 
-        &.has-background .user-profile-image {
-            border-radius: 18px;
-
-            background: none !important;
-        }
-
         .staff-counters {
-            @include ClearMenu();
+            @include ClearMenuNoRounding();
 
             margin-bottom: 5px;
             color: var(--primary);
             backdrop-filter: blur(1rem);
+            border-radius: 18px 18px 0 0;
 
-            width: calc(100% - 20px);
+            width: calc(100% - 33px);
+        }
+
+        .user-profile-image {
+            width: calc(100% - 15px) !important;
         }
 
         #collapsed-info-panel dl {
@@ -47,9 +50,10 @@
         }
 
         .details {
-            @include ClearMenu();
+            @include ClearMenuNoRounding();
 
-            width: calc(100% - 10px) !important;
+            width: calc(100% - 15px) !important;
+            border-radius: 0 0 18px 18px;
 
             .primary {
                 // ???
@@ -65,11 +69,6 @@
         .secondary {
             border-top: 0px;
         }
-    }
-
-    .details,
-    .user-content {
-        background: none;
     }
 }
 
@@ -113,13 +112,13 @@
     }
 
     div {
-        border: 0 !important
+        border: 0 !important;
     }
 
     .quick-access-panel {
         position: relative;
 
-        top: .375em;
+        top: 0.375em;
         padding-left: 5px;
     }
 }
@@ -135,18 +134,14 @@
 
 .user-card .card-content,
 .group-card .card-content {
-    backdrop-filter: blur(1rem);
-    background: transparent;
-    border-radius: 18px;
+    @include ClearMenu();
+
+    background: transparent !important;
 }
 
 #user-card,
 .fk-d-menu {
     border-radius: 18px !important;
-
-    &.user-card {
-        background: transparent;
-    }
 
     button {
         border-radius: 16px !important;
@@ -161,7 +156,7 @@
 .user-badge,
 .more-user-badges a,
 .reviewable-filters {
-//.user:not(.directory-table__row) {
+    //.user:not(.directory-table__row) {
     @include ClearMenu();
 
     details,
@@ -181,7 +176,7 @@
 }
 
 .user-main .staff-counters a,
-.user-main .staff-counters>div {
+.user-main .staff-counters > div {
     color: var(--primary);
 
     span {
@@ -194,13 +189,11 @@
 }
 
 @media (width >=48rem) {
-
     // core has this desktop only so it should probably be that way here too
     .user-main .about .details img.avatar {
         margin: 0px 20px 10px 4px !important;
     }
 }
-
 
 .user-preferences {
     .control-group button {
@@ -217,11 +210,14 @@
     input {
         @include ClearMenu();
 
-        background-color: rgba(var(--secondary-rgb), 0.5) !important; // very nice inconsistent background use
+        background-color: rgba(
+            var(--secondary-rgb),
+            0.5
+        ) !important; // very nice inconsistent background use
     }
 
     input {
-        border-bottom: 1px solid rgba(var(--primary-rgb), .2) !important;
+        border-bottom: 1px solid rgba(var(--primary-rgb), 0.2) !important;
     }
 }
 
@@ -234,7 +230,7 @@
     padding-top: 5px;
 
     li a {
-        transition: all cubic-bezier(0.075, 0.82, 0.165, 1) .3s;
+        transition: all cubic-bezier(0.075, 0.82, 0.165, 1) 0.3s;
         border-radius: 12px 12px 8px 8px !important;
     }
 }
@@ -258,7 +254,6 @@
 .user-secondary-navigation {
     border: 0 !important;
 }
-
 
 // DEV
 // .d-header {
@@ -288,4 +283,31 @@
 
 .sidebar-filter__input {
     @include ClearMenuNoBlur();
+}
+
+.rewind-container.--fullscreen {
+    position: unset !important;
+    width: 100%;
+}
+
+.rewind__scroll-wrapper {
+    background: transparent;
+}
+
+.rewind__header {
+    border-radius: 18px;
+}
+
+.--ai-usage .matrix-container {
+    @include ClearMenu();
+}
+
+.rewind-report-title {
+    @include ClearMenu();
+
+    margin-bottom: 0.5em;
+}
+
+.rewind-card {
+    border-radius: 18px !important;
 }
