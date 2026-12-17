@@ -28,7 +28,7 @@ Tile_Size:
   type: string
 
 PrimaryBlurFactor:
-  default: "3rem"
+  default: "1.5rem"
   description: "The radius of the blur for menus, modals, and the body. Any standard css unit will work."
   type: string
 

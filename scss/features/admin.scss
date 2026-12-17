@@ -669,3 +669,16 @@ div.edit-category .edit-category-title-bar {
         @include ClearMenuNoBlur();
     }
 }
+
+.db-site-advice {
+    @include ClearMenu();
+
+    .db-site-advice__header {
+        background: transparent;
+    }
+}
+
+.upcoming-change__group-controls .d-multi-select-trigger,
+.upcoming-change__group-controls .d-multi-select-trigger__selected-item {
+    @include ClearMenuNoBlur();
+}

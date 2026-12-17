@@ -90,6 +90,7 @@ controls ul li a,
 .user-controls a,
 .controls a.btn {
     background: $BGPrimary !important;
+    border-radius: 18px;
 
     &.create,
     &.compose-pm,
@@ -188,13 +189,17 @@ summary {
     background-color: $BGPrimary !important;
 }
 
-.controls .btn,
+.controls .btn:not(.btn-danger):not(.btn-primary),
 .form-kit__control-password-wrapper {
     @include ClearMenuNoBlur();
 
     .form-kit__control-password {
         background: transparent;
     }
+}
+
+.btn-danger, .btn-primary {
+    border-radius: 18px !important;
 }
 
 .select-kit.multi-select .multi-select-header {

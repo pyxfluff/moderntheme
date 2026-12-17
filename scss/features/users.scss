@@ -285,3 +285,7 @@
 // .user-menu .quick-access-panel .read {
 //   background: transparent;
 // }
+
+.sidebar-filter__input {
+    @include ClearMenuNoBlur();
+}
