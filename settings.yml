@@ -40,3 +40,8 @@ Post_Tags:
 Remove_Default_Borders:
   default: true
   description: '(EXPERIMENTAL) If enabled, all borders added by the default/"foundation" on buttons will be removed to conform to the theme''s style. Disable if this causes problems for your forum and report issues.'
+
+Enable_Xreplace:
+  default: true
+  description: 'Enables Xreplace: replaces the elonified Twitter logo with the bird'
+  type: bool
