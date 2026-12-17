@@ -18,7 +18,7 @@ export default apiInitializer((api) => {
       if (userBg) {
         document.documentElement.style.setProperty(
           "--profile-bg-img",
-          `url(${userBg})`
+          document.querySelector(".user-profile-image").style.backgroundImage
         );
       } else {
         document.documentElement.style.removeProperty("--profile-bg-img");
